@@ -1,0 +1,272 @@
+/*homepage-cart adding*/
+.products h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 30px;     /* Bigger font size */
+    font-weight: bold;
+}
+
+.product-section h3 {
+    font-size: 24px;              /* Bigger font */
+    color: white;                 /* White text */
+    margin: 30px 0 10px 30px;     /* Space around it, especially left-aligned */
+    font-weight: bold;
+    text-align: left;             /* Align to left */
+  }
+  
+.product-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+  }
+  
+  .product-card {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    width: 200px;
+    transition: transform 0.2s;
+    text-align: center;
+  }
+  
+  .product-card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .product-image-box {
+    background-color: #f5f5f5;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .product-image-box img {
+    max-height: 130px;
+    object-fit: contain;
+  }
+  
+  .product-name {
+    border: 1px solid red;
+}
+
+  
+  .product-description {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 5px;
+  }
+  
+  .product-price {
+    font-size: 14px;
+    color: #007b00;
+    font-weight: bold;
+  }
+  
+  .cart-icon {
+    font-size: 30px !important;  /* size change */
+    color: white;
+    padding: 6px 10px;
+    text-decoration: none;
+    display: inline-block;
+    line-height: 1;
+}
+
+
+.cart-icon:hover {
+    color: #d4ffd4;
+    transform: scale(1.1); /* Optional: little zoom effect on hover */
+}
+
+  .add-to-cart {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 8px;
+    transition: background-color 0.2s;
+  }
+  
+  .add-to-cart:hover {
+    background-color: #218838;
+  }
+   
+  /*homepage-top section design*/
+  /* Reset and basic styles */
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #428755; /* Medium green color */
+    color: white; /* Makes the text white for better contrast on green */
+}
+  
+  /* Header styles */
+  .top-header {
+    height: 100px; /* 🔁 Set your desired height */
+    display: flex;
+    align-items: center;
+    padding: 0 40px; /* Keep horizontal padding */
+    background-color: #428755;
+}
+
+  
+  .header-left {
+    flex: 0 0 auto;
+    margin-right: 20px;
+  }
+  
+
+  .logo-top {
+    width: 80px;
+    height: 80px; /* Add height to maintain a circle */
+    border-radius: 50%; /* Makes it circular */
+    object-fit: cover;  
+    border: 2px solid #99BF98;
+    margin-left: -10px;
+  }
+  
+  
+  .header-center {
+    flex: 1;
+    margin-right: 20px;
+  }
+  
+  .search-bar {
+    width: 500px;
+    height: 62px;
+    flex-shrink: 0;
+    padding: 8px 15px;
+    border: 1px solid #ddd;
+    border-radius: 60px;
+    font-size: 18px;
+  }
+  
+  .login-register {
+    display: flex;
+    gap: 10px; /* space between Log In and Register */
+    align-items: center;
+  }
+  
+  .login-register .btn {
+    padding: 8px 14px;
+    font-size: 15px;
+    border-radius: 6px;
+  }
+  
+  
+  .header-right {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+  }
+  
+  .header-right a {
+    text-decoration: none;
+    color: #f2f2f2;
+    font-weight: 500;
+    font-size: 20px;
+    white-space: nowrap;
+    transition: color 0.2s;
+  }
+  
+  .header-right a:hover {
+    color: white;                 /* makes text white */
+    font-size: 22px;              /* increases size on hover */
+    text-decoration: underline;   /* adds underline */
+    transition: all 0.3s ease;    /* smooth animation */
+}
+
+  
+  .header-right .btn {
+    background-color: #28a745;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+  }
+  
+  .header-right .btn:hover {
+    background-color: #218838;
+  }
+  
+  .header-line {
+    border: 0;
+    height: 1px;
+    background-color: #ddd;
+    margin: 0;
+    width: 100%;
+  }
+  
+  /* Banner section */
+  
+  /* Style both Log In and Register buttons */
+  .header-right .btn {
+    background-color: white;
+    color: #4CAF50;             /* green text to match theme */
+    padding: 8px 16px;
+    border: none;
+    border-radius: 26px;
+    font-weight: bold;
+    font-size: 16px;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  /* Hover effect for buttons */
+  .header-right .btn:hover {
+    background-color: #4CAF50; 
+  }
+  
+  .user-greeting {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+    color: white;
+    font-weight: bold;
+}
+
+.user-greeting .user-icon {
+    font-size: 26px;
+    color: white;
+}
+
+.logout-link {
+  margin-left: 10px;
+  font-size: 14px;
+  color: #f2f2f2;
+  text-decoration: none;
+}
+
+.logout-link:hover {
+  color: #ffcccc;
+  text-decoration: underline;
+}
+
+.header-right a.active {
+  text-decoration: underline;
+  font-weight: bold;
+  color: white;
+}
+
+  /* hover effect */
+  
+  
+  
+  
